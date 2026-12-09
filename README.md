@@ -39,6 +39,7 @@ Móvil (375 px): ![Imagen de vista en movil](image-1.png)
 Escritorio (1440 px): ![imagen de vista en escritorio](image.png)
 
 [Validación del HTML con W3C](https://validator.w3.org/nu/?doc=https%3A%2F%2Fcrossoby.github.io%2Fvalhalla-landing-emmanuel-silva%2F)
+![imagen del check](validacion-w3c.png)
 
 ## Recursos visuales
 
