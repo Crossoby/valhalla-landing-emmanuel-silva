@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba tecnica</title> 
+    <link rel="stylesheet" href="./css/estilos.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>  
+    <script>
+			tailwind.config = {
+				corePlugins: {
+					preflight: false
+				},
+				theme: {
+					extend: {
+						colors: {
+							"tarjeta": "var(--color-tarjeta)",
+							"acento": "var(--color-acento)",
+							"secundario": "var(--color-secundario)",
+							"sobre-acento": "var(--color-sobre-acento)"
+						},
+						fontFamily: {
+							sans: ["Inter", "Arial", "sans-serif"]
+						}
+					}
+				}
+			}
+		</script>
+<body>
+    <header id="inicio">
+			<div class="barra">
+				<a href="#inicio" class="marca">Valhalla</a>
+				<nav aria-label="Navegación principal" class="menu-escritorio">
+					<ul>
+						<li>
+							<a href="#inicio">Inicio</a>
+						</li>
+						<li>
+							<a href="#nosotros">Nosotros</a>
+						</li>
+						<li>
+							<a href="#servicios">Servicios</a>
+						</li>
+						<li>
+							<a href="#preguntas">Preguntas</a>
+						</li>
+						<li>
+							<a href="#testimonios">Testimonios</a>
+						</li>
+						<li>
+							<a href="#precios">Precios</a>
+						</li>
+					</ul>
+				</nav>
+				<details class="menu-movil">
+					<summary>Menú</summary>
+					<nav aria-label="Navegación móvil">
+						<ul>
+							<li>
+								<a href="#inicio">Inicio</a>
+							</li>
+							<li>
+								<a href="#nosotros">Nosotros</a>
+							</li>
+							<li>
+								<a href="#servicios">Servicios</a>
+							</li>
+							<li>
+								<a href="#preguntas">Preguntas</a>
+							</li>
+							<li>
+								<a href="#testimonios">Testimonios</a>
+							</li>
+							<li>
+								<a href="#precios">Precios</a>
+							</li>
+						</ul>
+					</nav>
+				</details>
+			</div>
+		</header>
+        <main>
+            <section aria-labelledby="titulo-portada" class="portada">
+				<h1 id="titulo-portada">
+					<span class="destacado">Soluciones inteligentes para hacer crecer</span>
+					<span>tu negocio en línea</span>
+				</h1>
+				<p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+				<form action="#aviso-portada" class="formulario">
+					<label for="correo-portada">Correo electrónico</label>
+					<div class="campo-correo">
+						<input id="correo-portada" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+						<button type="submit">Suscribirme</button>
+					</div>
+					<p id="aviso-portada" role="status" class="aviso">Correo válido. Esta maqueta no guarda direcciones.</p>
+				</form>
+			</section>
+            <section id="nosotros" class="dos-columnas">
+				<div>
+					<p class="etiqueta">Nosotros</p>
+					<h2>El mejor lugar para auditar tu software</h2>
+					<p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
+					<a href="#servicios" class="boton">Conoce más →</a>
+				</div>
+				<img src="./recursos/imagenes/auditoria.webp" alt="Una persona programa frente a varios monitores iluminados." width="443" height="413">
+			</section>
+        </main>
+</body>
+</html>
