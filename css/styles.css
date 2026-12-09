@@ -1,11 +1,12 @@
 :root {
-	--color-fondo: #0D121C;
-	--color-tarjeta: #1C2333;
-	--color-pie: #1E293B;
+	--color-bg: #0D121C;
+	--color-surface: #1C2333;
+	--color-footer: #1E293B;
 	--color-acento: #D6F98A;
-	--color-texto: #FFFFFF;
-	--color-secundario: #8A93A6;
-	--color-sobre-acento: #0D121C;
+	--color-accent: var(--color-acento);
+	--color-text: #FFFFFF;
+	--color-muted: #8A93A6;
+	--color-on-accent: #0D121C;
 	--color-error: #FF6B6B;
 
 	--fuente-texto: "Inter", Arial, sans-serif;
@@ -25,8 +26,8 @@ body, h1, h2, h3, p, ul, figure, blockquote {
 }
 
 body {
-	background-color: var(--color-fondo);
-	color: var(--color-texto);
+	background-color: var(--color-bg);
+	color: var(--color-text);
 	font-family: var(--fuente-texto);
 	line-height: 1.6;
 }
@@ -50,7 +51,7 @@ img {
 	height: auto;
 }
 
-main, .barra {
+main, .header-bar {
 	max-width: 70rem;
 	margin: 0 auto;
 	padding: 0 1.25rem;
@@ -65,28 +66,28 @@ a {
 	text-decoration: none;
 }
 
-a:hover, summary:hover, .destacado {
-	color: var(--color-acento);
+a:hover, summary:hover, .highlight {
+	color: var(--color-accent);
 }
 
 :focus-visible {
-	outline: 3px solid var(--color-acento);
+	outline: 3px solid var(--color-accent);
 	outline-offset: 3px;
 }
 
-.barra, .lista-servicios article, figcaption {
+.header-bar, .service-list article, figcaption {
 	display: flex;
 	align-items: center;
 	gap: var(--espacio-medio);
 }
 
-.barra {
+.header-bar {
 	justify-content: space-between;
 	align-items: baseline;
 	padding-block: var(--espacio-medio);
 }
 
-.marca {
+.brand {
 	font-size: 1.5rem;
 	font-weight: 700;
 }
@@ -96,84 +97,84 @@ header ul {
 	list-style: none;
 }
 
-.menu-movil {
+.mobile-menu {
 	text-align: right;
 }
 
-.menu-movil li, .aviso {
+.mobile-menu li, .form-message {
 	margin-top: var(--espacio-corto);
 }
 
-.menu-escritorio, .aviso {
+.desktop-menu, .form-message {
 	display: none;
 }
 
-.portada {
+.hero {
 	padding: 3rem 0 1rem;
 	text-align: center;
 }
 
-.destacado, .aviso:target {
+.highlight, .form-message:target {
 	display: block;
 }
 
-.portada > p, .dos-columnas h2 + p, .lista-servicios p, #preguntas details p {
-	color: var(--color-secundario);
+.hero > p, .two-columns h2 + p, .service-list p, #faq details p {
+	color: var(--color-muted);
 }
 
-.portada > p {
+.hero > p {
 	max-width: 38rem;
 	margin: var(--espacio-medio) auto;
 }
 
-.dos-columnas, .lista-servicios {
+.two-columns, .service-list {
 	display: grid;
 	gap: var(--espacio-grande);
 }
 
-.etiqueta {
+.section-label {
 	display: inline-block;
 	border-radius: var(--radio-boton);
 	font-weight: 600;
 	margin-bottom: var(--espacio-corto);
 	padding: 0.2rem 0.85rem;
-	background-color: var(--color-tarjeta);
-	color: var(--color-acento);
+	background-color: var(--color-surface);
+	color: var(--color-accent);
 	font-size: 0.875rem;
 }
 
-#nosotros > img {
+#about > img {
 	width: 100%;
 	border-radius: var(--radio-tarjeta);
 }
 
-.lista-servicios img {
+.service-list img {
 	flex-shrink: 0;
 	padding: 0.65rem;
 	border-radius: 50%;
-	background-color: var(--color-acento);
+	background-color: var(--color-accent);
 }
 
-#preguntas details {
+#faq details {
 	padding-block: var(--espacio-medio);
-	border-bottom: 1px solid var(--color-tarjeta);
+	border-bottom: 1px solid var(--color-surface);
 }
 
 summary, button {
 	cursor: pointer;
 }
 
-.formulario {
+.signup-form {
 	max-width: 28rem;
 	margin-top: 1.5rem;
 	text-align: left;
 }
 
-.portada .formulario {
+.hero .signup-form {
 	margin-inline: auto;
 }
 
-.campo-correo, .controles, footer nav {
+.email-field, .carousel-controls, footer nav {
 	display: flex;
 	flex-wrap: wrap;
 	gap: var(--espacio-corto);
@@ -184,50 +185,50 @@ input, button {
 	font: inherit;
 }
 
-.campo-correo input, .boton, button {
+.email-field input, .button-link, button {
 	padding: 0.65rem 1.2rem;
 	border-radius: var(--radio-boton);
 }
 
-.campo-correo input {
+.email-field input {
 	flex: 1 1 10rem;
 	min-width: 0;
-	border: 1px solid var(--color-secundario);
-	background-color: var(--color-fondo);
-	color: var(--color-texto);
+	border: 1px solid var(--color-muted);
+	background-color: var(--color-bg);
+	color: var(--color-text);
 }
 
 input:user-invalid {
 	border-color: var(--color-error);
 }
 
-.boton, button {
+.button-link, button {
 	border: 0;
-	background-color: var(--color-acento);
-	color: var(--color-sobre-acento);
+	background-color: var(--color-accent);
+	color: var(--color-on-accent);
 	font-weight: 600;
 }
 
-.boton {
+.button-link {
 	display: inline-block;
 	margin-top: var(--espacio-medio);
 }
 
-.boton:hover, button:hover {
-	background-color: var(--color-texto);
-	color: var(--color-sobre-acento);
+.button-link:hover, button:hover {
+	background-color: var(--color-text);
+	color: var(--color-on-accent);
 }
 
-.controles a {
+.carousel-controls a {
 	display: grid;
 	place-items: center;
 	width: 2.75rem;
 	height: 2.75rem;
 	border-radius: 50%;
-	background-color: var(--color-tarjeta);
+	background-color: var(--color-surface);
 }
 
-.carrusel {
+.carousel {
 	display: flex;
 	gap: var(--espacio-medio);
 	overflow-x: auto;
@@ -235,18 +236,18 @@ input:user-invalid {
 	scroll-snap-type: x mandatory;
 }
 
-.carrusel figure {
+.carousel figure {
 	flex: 0 0 100%;
 	padding: 1.5rem;
 	border-radius: var(--radio-tarjeta);
-	background-color: var(--color-tarjeta);
+	background-color: var(--color-surface);
 	scroll-snap-align: start;
 	scroll-margin-top: 8rem;
 }
 
-.carrusel figure:target, .carrusel:not(:has(:target)) figure:first-child {
-	background-color: var(--color-acento);
-	color: var(--color-sobre-acento);
+.carousel figure:target, .carousel:not(:has(:target)) figure:first-child {
+	background-color: var(--color-accent);
+	color: var(--color-on-accent);
 }
 
 figcaption img {
@@ -263,7 +264,7 @@ blockquote {
 
 footer {
 	padding: var(--espacio-grande) var(--espacio-medio);
-	background-color: var(--color-pie);
+	background-color: var(--color-footer);
 	text-align: center;
 }
 
@@ -272,20 +273,20 @@ footer nav {
 }
 
 @media (min-width: 48rem) {
-	.menu-movil {
+	.mobile-menu {
 		display: none;
 	}
 
-	.menu-escritorio {
+	.desktop-menu {
 		display: block;
 	}
 
-	.menu-escritorio ul {
+	.desktop-menu ul {
 		display: flex;
 		gap: var(--espacio-medio);
 	}
 
-	.portada {
+	.hero {
 		padding: 5rem 0 2rem;
 	}
 
@@ -293,16 +294,16 @@ footer nav {
 		font-size: 3.4rem;
 	}
 
-	.dos-columnas {
+	.two-columns {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 		align-items: center;
 	}
 
-	.carrusel {
+	.carousel {
 		scroll-padding-right: calc(100% - 24rem);
 	}
 
-	.carrusel figure {
+	.carousel figure {
 		flex-basis: 24rem;
 	}
 }

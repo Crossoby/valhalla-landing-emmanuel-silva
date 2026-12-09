@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prueba tecnica</title> 
-    <link rel="stylesheet" href="./css/estilos.css">
+    <link rel="stylesheet" href="./css/styles.css">
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>  
     <script>
@@ -15,10 +15,10 @@
 				theme: {
 					extend: {
 						colors: {
-							"tarjeta": "var(--color-tarjeta)",
-							"acento": "var(--color-acento)",
-							"secundario": "var(--color-secundario)",
-							"sobre-acento": "var(--color-sobre-acento)"
+							"surface": "var(--color-surface)",
+							"accent": "var(--color-accent)",
+							"muted": "var(--color-muted)",
+							"on-accent": "var(--color-on-accent)"
 						},
 						fontFamily: {
 							sans: ["Inter", "Arial", "sans-serif"]
@@ -29,52 +29,52 @@
 		</script>
 </head>
 <body>
-    <header id="inicio">
-			<div class="barra">
-				<a href="#inicio" class="marca">Valhalla</a>
-				<nav aria-label="Navegación principal" class="menu-escritorio">
+    <header id="home">
+			<div class="header-bar">
+				<a href="#home" class="brand">Valhalla</a>
+				<nav aria-label="Navegación principal" class="desktop-menu">
 					<ul>
 						<li>
-							<a href="#inicio">Inicio</a>
+							<a href="#home">Inicio</a>
 						</li>
 						<li>
-							<a href="#nosotros">Nosotros</a>
+							<a href="#about">Nosotros</a>
 						</li>
 						<li>
-							<a href="#servicios">Servicios</a>
+							<a href="#services">Servicios</a>
 						</li>
 						<li>
-							<a href="#preguntas">Preguntas</a>
+							<a href="#faq">Preguntas</a>
 						</li>
 						<li>
-							<a href="#testimonios">Testimonios</a>
+							<a href="#testimonials">Testimonios</a>
 						</li>
 						<li>
-							<a href="#precios">Precios</a>
+							<a href="#pricing">Precios</a>
 						</li>
 					</ul>
 				</nav>
-				<details class="menu-movil">
+				<details class="mobile-menu">
 					<summary>Menú</summary>
 					<nav aria-label="Navegación móvil">
 						<ul>
 							<li>
-								<a href="#inicio">Inicio</a>
+								<a href="#home">Inicio</a>
 							</li>
 							<li>
-								<a href="#nosotros">Nosotros</a>
+								<a href="#about">Nosotros</a>
 							</li>
 							<li>
-								<a href="#servicios">Servicios</a>
+								<a href="#services">Servicios</a>
 							</li>
 							<li>
-								<a href="#preguntas">Preguntas</a>
+								<a href="#faq">Preguntas</a>
 							</li>
 							<li>
-								<a href="#testimonios">Testimonios</a>
+								<a href="#testimonials">Testimonios</a>
 							</li>
 							<li>
-								<a href="#precios">Precios</a>
+								<a href="#pricing">Precios</a>
 							</li>
 						</ul>
 					</nav>
@@ -82,53 +82,53 @@
 			</div>
 		</header>
         <main>
-            <section aria-labelledby="titulo-portada" class="portada">
-				<h1 id="titulo-portada">
-					<span class="destacado">Soluciones inteligentes para hacer crecer</span>
+            <section aria-labelledby="hero-title" class="hero">
+				<h1 id="hero-title">
+					<span class="highlight">Soluciones inteligentes para hacer crecer</span>
 					<span>tu negocio en línea</span>
 				</h1>
 				<p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
-				<form action="#aviso-portada" class="formulario">
-					<label for="correo-portada">Correo electrónico</label>
-					<div class="campo-correo">
-						<input id="correo-portada" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+				<form action="#hero-message" class="signup-form">
+					<label for="hero-email">Correo electrónico</label>
+					<div class="email-field">
+						<input id="hero-email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
 						<button type="submit">Suscribirme</button>
 					</div>
-					<p id="aviso-portada" role="status" class="aviso">Correo válido. Esta maqueta no guarda direcciones.</p>
+					<p id="hero-message" role="status" class="form-message">Correo válido. Esta maqueta no guarda direcciones.</p>
 				</form>
 			</section>
-            <section id="nosotros" class="dos-columnas">
+            <section id="about" class="two-columns">
 				<div>
-					<p class="etiqueta">Nosotros</p>
+					<p class="section-label">Nosotros</p>
 					<h2>El mejor lugar para auditar tu software</h2>
 					<p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
-					<a href="#servicios" class="boton">Conoce más →</a>
+					<a href="#services" class="button-link">Conoce más →</a>
 				</div>
-				<img src="./recursos/imagenes/auditoria.webp" alt="Una persona programa frente a varios monitores iluminados." width="443" height="413">
+				<img src="./assets/img/auditoria.webp" alt="Una persona programa frente a varios monitores iluminados." width="443" height="413">
 			</section>
-            <section id="servicios" class="dos-columnas">
+            <section id="services" class="two-columns">
 				<div>
-					<p class="etiqueta">Cómo funciona</p>
+					<p class="section-label">Cómo funciona</p>
 					<h2>Acompañamos a equipos en toda Latinoamérica</h2>
 					<p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
 				</div>
-				<div class="lista-servicios">
+				<div class="service-list">
 					<article>
-						<img src="./recursos/iconos/publicacion.svg" alt="" width="44" height="44">
+						<img src="./assets/icons/publicacion.svg" alt="" width="44" height="44">
 						<div>
 							<h3>Publicación</h3>
 							<p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
 						</div>
 					</article>
 					<article>
-						<img src="./recursos/iconos/analitica.svg" alt="" width="44" height="44">
+						<img src="./assets/icons/analitica.svg" alt="" width="44" height="44">
 						<div>
 							<h3>Analítica</h3>
 							<p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
 						</div>
 					</article>
 					<article>
-						<img src="./recursos/iconos/acompanamiento.svg" alt="" width="44" height="44">
+						<img src="./assets/icons/acompanamiento.svg" alt="" width="44" height="44">
 						<div>
 							<h3>Acompañamiento</h3>
 							<p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
@@ -136,7 +136,7 @@
 					</article>
 				</div>
 			</section>
-            <section id="preguntas" class="dos-columnas">
+            <section id="faq" class="two-columns">
 				<div>
 					<h2>Preguntas frecuentes</h2>
 					<div>
@@ -155,30 +155,30 @@
 					</div>
 				</div>
 				<div>
-					<h2 id="titulo-boletin">¿Cómo podemos ayudarte?</h2>
+					<h2 id="newsletter-title">¿Cómo podemos ayudarte?</h2>
 					<p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
-					<form action="#aviso-boletin" class="formulario">
-						<label for="correo-boletin">Correo electrónico</label>
-						<div class="campo-correo">
-							<input id="correo-boletin" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+					<form action="#newsletter-message" class="signup-form">
+						<label for="newsletter-email">Correo electrónico</label>
+						<div class="email-field">
+							<input id="newsletter-email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
 							<button type="submit">Suscribirme</button>
 						</div>
-						<p id="aviso-boletin" role="status" class="aviso">Correo válido. Esta maqueta no guarda direcciones.</p>
+						<p id="newsletter-message" role="status" class="form-message">Correo válido. Esta maqueta no guarda direcciones.</p>
 					</form>
 				</div>
 			</section>
-            <section id="testimonios">
-				<p class="etiqueta">Testimonios</p>
+            <section id="testimonials">
+				<p class="section-label">Testimonios</p>
 				<h2>Lo que dicen nuestros clientes</h2>
-				<nav class="controles" aria-label="Elegir testimonio">
-					<a href="#testimonio-1" aria-label="Ver testimonio de Amelia Ortiz">1</a>
-					<a href="#testimonio-2" aria-label="Ver testimonio de Jacobo Restrepo">2</a>
-					<a href="#testimonio-3" aria-label="Ver testimonio de Mariana Quintero">3</a>
+				<nav class="carousel-controls" aria-label="Elegir testimonio">
+					<a href="#testimonial-1" aria-label="Ver testimonio de Amelia Ortiz">1</a>
+					<a href="#testimonial-2" aria-label="Ver testimonio de Jacobo Restrepo">2</a>
+					<a href="#testimonial-3" aria-label="Ver testimonio de Mariana Quintero">3</a>
 				</nav>
-				<div class="carrusel" tabindex="0" role="region" aria-label="Testimonios de clientes">
-					<figure id="testimonio-1" tabindex="-1">
+				<div class="carousel" tabindex="0" role="region" aria-label="Testimonios de clientes">
+					<figure id="testimonial-1" tabindex="-1">
 						<figcaption>
-							<img src="./recursos/imagenes/amelia.webp" alt="" width="44" height="44">
+							<img src="./assets/img/amelia.webp" alt="" width="44" height="44">
 							<div>
 								<p>Amelia Ortiz</p>
 								<p>Gerente general</p>
@@ -186,9 +186,9 @@
 						</figcaption>
 						<blockquote>“Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.”</blockquote>
 					</figure>
-					<figure id="testimonio-2" tabindex="-1">
+					<figure id="testimonial-2" tabindex="-1">
 						<figcaption>
-							<img src="./recursos/imagenes/jacobo.webp" alt="" width="44" height="44">
+							<img src="./assets/img/jacobo.webp" alt="" width="44" height="44">
 							<div>
 								<p>Jacobo Restrepo</p>
 								<p>CTO</p>
@@ -196,9 +196,9 @@
 						</figcaption>
 						<blockquote>“Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.”</blockquote>
 					</figure>
-					<figure id="testimonio-3" tabindex="-1">
+					<figure id="testimonial-3" tabindex="-1">
 						<figcaption>
-							<img src="./recursos/imagenes/mariana.webp" alt="" width="44" height="44">
+							<img src="./assets/img/mariana.webp" alt="" width="44" height="44">
 							<div>
 								<p>Mariana Quintero</p>
 								<p>Líder de producto</p>
@@ -208,41 +208,41 @@
 					</figure>
 				</div>
 			</section>
-            <section id="precios" class="font-sans">
+            <section id="pricing" class="font-sans">
 				<h2 class="text-3xl font-bold">Precios</h2>
 				<div class="mt-5 grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
-					<article class="flex flex-col rounded-3xl bg-tarjeta p-6">
+					<article class="flex flex-col rounded-3xl bg-surface p-6">
 						<h3 class="text-xl font-semibold">Básico</h3>
-						<p class="mt-3 text-3xl font-bold text-acento">40 USD</p>
-						<p class="text-sm text-secundario">por repositorio al mes</p>
+						<p class="mt-3 text-3xl font-bold text-accent">40 USD</p>
+						<p class="text-sm text-muted">por repositorio al mes</p>
 						<ul class="my-4 list-disc pl-5">
 							<li>Revisión de calidad del código</li>
 							<li>Resumen de riesgos detectados</li>
 							<li>Reporte mensual por repositorio</li>
 						</ul>
-						<a class="mt-auto rounded-full bg-acento px-4 py-3 text-center font-semibold text-sobre-acento hover:bg-white focus-visible:underline" href="#preguntas">Consultar plan Básico</a>
+						<a class="mt-auto rounded-full bg-accent px-4 py-3 text-center font-semibold text-on-accent hover:bg-white focus-visible:underline" href="#faq">Consultar plan Básico</a>
 					</article>
-					<article class="flex flex-col rounded-3xl bg-tarjeta p-6 border-2 border-solid border-acento">
+					<article class="flex flex-col rounded-3xl bg-surface p-6 border-2 border-solid border-accent">
 						<h3 class="text-xl font-semibold">Pro</h3>
-						<p class="mt-3 text-3xl font-bold text-acento">70 USD</p>
-						<p class="text-sm text-secundario">por repositorio al mes</p>
+						<p class="mt-3 text-3xl font-bold text-accent">70 USD</p>
+						<p class="text-sm text-muted">por repositorio al mes</p>
 						<ul class="my-4 list-disc pl-5">
 							<li>Todo lo del plan Básico</li>
 							<li>Análisis de rendimiento</li>
 							<li>Revisión de hallazgos con un auditor</li>
 						</ul>
-						<a class="mt-auto rounded-full bg-acento px-4 py-3 text-center font-semibold text-sobre-acento hover:bg-white focus-visible:underline" href="#preguntas">Consultar plan Pro</a>
+						<a class="mt-auto rounded-full bg-accent px-4 py-3 text-center font-semibold text-on-accent hover:bg-white focus-visible:underline" href="#faq">Consultar plan Pro</a>
 					</article>
-					<article class="flex flex-col rounded-3xl bg-tarjeta p-6">
+					<article class="flex flex-col rounded-3xl bg-surface p-6">
 						<h3 class="text-xl font-semibold">Empresa</h3>
-						<p class="mt-3 text-3xl font-bold text-acento">110 USD</p>
-						<p class="text-sm text-secundario">por repositorio al mes</p>
+						<p class="mt-3 text-3xl font-bold text-accent">110 USD</p>
+						<p class="text-sm text-muted">por repositorio al mes</p>
 						<ul class="my-4 list-disc pl-5">
 							<li>Todo lo del plan Pro</li>
 							<li>Auditor asignado a tu equipo</li>
 							<li>Sesión de seguimiento de prioridades</li>
 						</ul>
-						<a class="mt-auto rounded-full bg-acento px-4 py-3 text-center font-semibold text-sobre-acento hover:bg-white focus-visible:underline" href="#preguntas">Consultar plan Empresa</a>
+						<a class="mt-auto rounded-full bg-accent px-4 py-3 text-center font-semibold text-on-accent hover:bg-white focus-visible:underline" href="#faq">Consultar plan Empresa</a>
 					</article>
 				</div>
 			</section>
@@ -250,10 +250,10 @@
         <footer>
 			<p>© 2026 Valhalla. Todos los derechos reservados.</p>
 			<nav aria-label="Pie de página">
-				<a href="#nosotros">Nosotros</a>
-				<a href="#servicios">Servicios</a>
-				<a href="#testimonios">Testimonios</a>
-				<a href="#inicio">Volver arriba ↑</a>
+				<a href="#about">Nosotros</a>
+				<a href="#services">Servicios</a>
+				<a href="#testimonials">Testimonios</a>
+				<a href="#home">Volver arriba ↑</a>
 			</nav>
 		</footer>
 </body>
