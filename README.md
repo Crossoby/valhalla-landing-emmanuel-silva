@@ -8,9 +8,9 @@ Valhalla es una landing page para una empresa de Medellín que audita la calidad
 
 ## Enlaces
 
-[Repositorio en GitHub](https://github.com/Crossoby/Prueba-tecnica)
+[Repositorio en GitHub](https://github.com/Crossoby/valhalla-landing-emmanuel-silva)
 
-GitHub Pages: pendiente de añadir el enlace verificado.
+[Sitio publicado en GitHub Pages](https://crossoby.github.io/valhalla-landing-emmanuel-silva/)
 
 ## Decisiones técnicas
 
@@ -38,7 +38,7 @@ Móvil (375 px): ![Imagen de vista en movil](image-1.png)
 
 Escritorio (1440 px): ![imagen de vista en escritorio](image.png)
 
-Validación del HTML con W3C: pendiente de adjuntar el resultado.
+[Validación del HTML con W3C](https://validator.w3.org/nu/?doc=https%3A%2F%2Fcrossoby.github.io%2Fvalhalla-landing-emmanuel-silva%2F)
 
 ## Recursos visuales
 
