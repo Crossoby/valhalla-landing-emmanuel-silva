@@ -27,6 +27,7 @@
 				}
 			}
 		</script>
+</head>
 <body>
     <header id="inicio">
 			<div class="barra">
@@ -104,6 +105,108 @@
 					<a href="#servicios" class="boton">Conoce más →</a>
 				</div>
 				<img src="./recursos/imagenes/auditoria.webp" alt="Una persona programa frente a varios monitores iluminados." width="443" height="413">
+			</section>
+            <section id="servicios" class="dos-columnas">
+				<div>
+					<p class="etiqueta">Cómo funciona</p>
+					<h2>Acompañamos a equipos en toda Latinoamérica</h2>
+					<p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
+				</div>
+				<div class="lista-servicios">
+					<article>
+						<img src="./recursos/iconos/publicacion.svg" alt="" width="44" height="44">
+						<div>
+							<h3>Publicación</h3>
+							<p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+						</div>
+					</article>
+					<article>
+						<img src="./recursos/iconos/analitica.svg" alt="" width="44" height="44">
+						<div>
+							<h3>Analítica</h3>
+							<p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+						</div>
+					</article>
+					<article>
+						<img src="./recursos/iconos/acompanamiento.svg" alt="" width="44" height="44">
+						<div>
+							<h3>Acompañamiento</h3>
+							<p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+						</div>
+					</article>
+				</div>
+			</section>
+            <section id="preguntas" class="dos-columnas">
+				<div>
+					<h2>Preguntas frecuentes</h2>
+					<div>
+						<details>
+							<summary>¿Cómo me registro en el servicio?</summary>
+							<p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+						</details>
+						<details>
+							<summary>¿Qué debo preparar antes de empezar?</summary>
+							<p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+						</details>
+						<details>
+							<summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+							<p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+						</details>
+					</div>
+				</div>
+				<div>
+					<h2 id="titulo-boletin">¿Cómo podemos ayudarte?</h2>
+					<p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+					<form action="#aviso-boletin" class="formulario">
+						<label for="correo-boletin">Correo electrónico</label>
+						<div class="campo-correo">
+							<input id="correo-boletin" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+							<button type="submit">Suscribirme</button>
+						</div>
+						<p id="aviso-boletin" role="status" class="aviso">Correo válido. Esta maqueta no guarda direcciones.</p>
+					</form>
+				</div>
+			</section>
+            <section id="testimonios">
+				<p class="etiqueta">Testimonios</p>
+				<h2>Lo que dicen nuestros clientes</h2>
+				<nav class="controles" aria-label="Elegir testimonio">
+					<a href="#testimonio-1" aria-label="Ver testimonio de Amelia Ortiz">1</a>
+					<a href="#testimonio-2" aria-label="Ver testimonio de Jacobo Restrepo">2</a>
+					<a href="#testimonio-3" aria-label="Ver testimonio de Mariana Quintero">3</a>
+				</nav>
+				<div class="carrusel" tabindex="0" role="region" aria-label="Testimonios de clientes">
+					<figure id="testimonio-1" tabindex="-1">
+						<figcaption>
+							<img src="./recursos/imagenes/amelia.webp" alt="" width="44" height="44">
+							<div>
+								<p>Amelia Ortiz</p>
+								<p>Gerente general</p>
+							</div>
+						</figcaption>
+						<blockquote>“Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.”</blockquote>
+					</figure>
+					<figure id="testimonio-2" tabindex="-1">
+						<figcaption>
+							<img src="./recursos/imagenes/jacobo.webp" alt="" width="44" height="44">
+							<div>
+								<p>Jacobo Restrepo</p>
+								<p>CTO</p>
+							</div>
+						</figcaption>
+						<blockquote>“Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.”</blockquote>
+					</figure>
+					<figure id="testimonio-3" tabindex="-1">
+						<figcaption>
+							<img src="./recursos/imagenes/mariana.webp" alt="" width="44" height="44">
+							<div>
+								<p>Mariana Quintero</p>
+								<p>Líder de producto</p>
+							</div>
+						</figcaption>
+						<blockquote>“Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.”</blockquote>
+					</figure>
+				</div>
 			</section>
         </main>
 </body>
