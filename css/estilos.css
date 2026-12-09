@@ -1,0 +1,45 @@
+:root {
+	--color-fondo: #0D121C;
+	--color-tarjeta: #1C2333;
+	--color-pie: #1E293B;
+	--color-acento: #D6F98A;
+	--color-texto: #FFFFFF;
+	--color-secundario: #8A93A6;
+	--color-sobre-acento: #0D121C;
+	--color-error: #FF6B6B;
+
+	--fuente-texto: "Inter", Arial, sans-serif;
+	--espacio-corto: 0.5rem;
+	--espacio-medio: 1rem;
+	--espacio-grande: 2rem;
+	--radio-tarjeta: 24px;
+	--radio-boton: 999px;
+}
+
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+body, h1, h2, h3, p, ul, figure, blockquote {
+	margin: 0;
+}
+
+body {
+	background-color: var(--color-fondo);
+	color: var(--color-texto);
+	font-family: var(--fuente-texto);
+	line-height: 1.6;
+}
+
+h1, h2, h3 {
+	line-height: 1.2;
+}
+
+h1 {
+	font-size: 2.4rem;
+}
+
+h2 {
+	margin-bottom: var(--espacio-medio);
+	font-size: 2rem;
+}
